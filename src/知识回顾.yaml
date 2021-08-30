@@ -115,28 +115,82 @@ $schema: Slideshow
             内容: 1.十二大职场综合能力
             对齐: 居左
         - 图片:
-            路径: 
+            路径: https://static.cleword.cn/uploads/89ffb262/51X95IOiiSZbuWiK9bqSW.JPG
             尺寸: 7
             对齐: 居中
 
         - 文本:
-            内容: 2.如何分析价值观？
+            内容: 2.如何提炼综合能力、知识/技能
             对齐: 居左
         - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/6YTGvEU2bEAPWrD1Ui5xY.JPG
-            尺寸: 7
-            对齐: 居中
-        - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/OFDVgqw0Xnyf4k9_Idu2F.JPG
+            路径: https://static.cleword.cn/uploads/89ffb262/rityusDOGcGE1W35Z_sTs.JPG
             尺寸: 7
             对齐: 居中
         - 文本:
-            内容: 3.如何分析自身优势？
+            内容: 总结
+            尺寸: 7
+            字宽: 6
+            对齐: 居中
+        - 文本:
+            内容: 冰山模型的中间层——综合能力：指导你如果要转行或换岗的话，可迁移的可能性是什么。
+                  冰山的最表层——知识和技能：指导你可以做什么。
             对齐: 居左
         - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/5IxM0qlxb7dH80UgwdtrM.JPG
+            路径: https://static.cleword.cn/uploads/89ffb262/hTHoAxW7xBPKYVW2k1spg.JPG
             尺寸: 7
             对齐: 居中
 
 
-    - 调用: Part3 如何筛选高薪行业
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: Part3 如何筛选高薪行业
+            尺寸: 7
+            字宽: 6
+            对齐: 居中
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/Yf1tQVJvyvoRJZAoB6TlS.JPG
+            尺寸: 7
+            对齐: 居中
+        - 文本:
+            内容: 3.1 6大行业判断标准
+            对齐: 居左
+        - 文本:
+            内容: 判断一个行业是否值得进入，有6大判断标准，分别是：
+            对齐: 居左
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/C22E23SZ2nh_pDVvAmHt3.JPG
+            尺寸: 7
+            对齐: 居中
+
+        - 文本:
+            内容: 3.2 2大维度判断行业发展前景
+            对齐: 居左
+        - 文本:
+            内容: 除此之外，市场规模和增长率这2大维度，也能帮助你进一步判断行业的发展前景。
+            对齐: 居左
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/X7gioCl_8nGfmD_9lwlBC.JPG
+            尺寸: 7
+            对齐: 居中
+
+        - 文本:
+            内容: 3.3 如何了解行业信息
+            对齐: 居左 
+        - 文本:
+            内容: 1. 16个常用的行业报告网站
+            对齐: 居左
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/X7gioCl_8nGfmD_9lwlBC.JPG
+            尺寸: 7
+            对齐: 居中
+        - 文本:
+            内容: 2. 了解行业信息的3个步骤
+            对齐: 居左
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/-o1pz9bgAkI-OnvWkG94Z.JPG
+            尺寸: 7
+            对齐: 居中
+
+    - 调用: 目录
