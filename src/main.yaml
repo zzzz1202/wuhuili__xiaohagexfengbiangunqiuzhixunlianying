@@ -3,6 +3,15 @@ $schema: Dialog
 对话:
   标题: 对话标题
 
+
+  大纲列表:
+    - 标题: 学习目标
+      等级: 1
+
+    - 标题: 课程大纲
+      等级: 1
+
+
   人物列表:
     - 姓名: 小哈哥
       地址: https://static.cleword.cn/uploads/89ffb262/KNbsuRakYWhb20hzoAwZZ.jpg
@@ -18,6 +27,9 @@ $schema: Dialog
         - 欢迎回来！我是你的职业规划师：小哈哥。
         - 本节课，我们将从职业规划的起点：职业定位出发，帮助你解决以下这2个核心问题：
 
+    - 大纲:
+        标题: 学习目标
+        等级: 1   
        
     - 图片:
         地址: https://static.cleword.cn/uploads/89ffb262/C-bZGsfumd23XkCR9peMd.JPG
@@ -65,3 +77,5 @@ $schema: Dialog
         - 下面，我们先来学习Part1的内容：职业定位3大要素。
     - 图片:
         地址: https://static.cleword.cn/uploads/89ffb262/HB-2il2JBTVsUFRbTfukE.JPG
+        
+    - 调用: 目录
