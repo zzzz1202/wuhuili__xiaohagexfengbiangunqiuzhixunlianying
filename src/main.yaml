@@ -1,7 +1,7 @@
 $schema: Dialog
 
 对话:
-  标题: 对话标题
+  标题: 课程大纲
 
 
   大纲列表:
@@ -14,7 +14,7 @@ $schema: Dialog
 
   人物列表:
     - 姓名: 小哈哥
-      地址: https://static.cleword.cn/uploads/89ffb262/KNbsuRakYWhb20hzoAwZZ.jpg
+      地址: https://static.cleword.cn/uploads/89ffb262/NtNJeMISPZew1RGXnnqu9.png
       
     - 姓名: 我
       方向: right
