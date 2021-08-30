@@ -89,6 +89,17 @@ $schema: Slideshow
             尺寸: 7
             对齐: 居中
 
+        - 文本:
+            内容: 总结
+            尺寸: 7
+            字宽: 6
+            对齐: 居中
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/q6SWB4AZD_2H3Th38uhyE.png
+            尺寸: 7
+            对齐: 居中
+
+
 
 
     - 调用: Part3 如何筛选高薪行业
