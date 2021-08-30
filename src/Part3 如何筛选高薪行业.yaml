@@ -189,7 +189,7 @@ $schema: Dialog
     - 发言:
         谁: 小哈哥
         说:
-        - 比如，我们先来浏览一下其中一个行业报告网站：艾瑞网 https://report.iresearch.cn/
+        - 比如，我们先来浏览一下其中一个行业报告网站：[艾瑞网](https://report.iresearch.cn/) 
 
 
 
