@@ -316,7 +316,6 @@ $schema: Dialog
 
 
 $schema:
-
     - 单选:
         选项:
         - 我清楚了！
