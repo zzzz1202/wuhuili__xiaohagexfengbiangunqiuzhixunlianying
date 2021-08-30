@@ -1,0 +1,15 @@
+{
+  "input": "src",
+  "main": "main",
+  "schema": {
+    "url": "https://surfer-modelling.cleword.cn/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://surfer.cleword.cn/#/system"
+  },
+  "version": "0.0.1",
+  "output": "out",
+  "name": "小哈哥x风变丨求职训练营",
+  "description": "500强职业经理人，助你斩获高薪offer"
+}
