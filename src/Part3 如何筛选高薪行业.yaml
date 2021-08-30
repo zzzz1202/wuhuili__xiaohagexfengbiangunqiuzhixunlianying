@@ -134,6 +134,43 @@ $schema: Dialog
         地址: https://static.cleword.cn/uploads/89ffb262/_bXCJBiZ9h0H07R0-WXk4.mp4
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/89ffb262/5av-vsEJx46XqhlC-GiEE.JPG
+
+    - 发言:
+        谁: 小哈哥
+        说:
+        - 打开任意一个行业报告网站，你就可以找到非常多的行业信息。比如，我们先来浏览一下[艾瑞网，点击即可跳转](https://report.iresearch.cn/) 
+
+    - 发言:
+        谁: 小哈哥
+        说:
+        - 下面，我来具体介绍一下了解行业信息的步骤，教你如何从这些行业报告中，找到最有用的信息！
+        - 请你点击下方视频，观看具体讲解。
+
+    - 大纲:
+        标题: 3.2 如何了解行业信息
+        等级: 2
+
+
+    - 视频:
+        地址: https://static.cleword.cn/uploads/89ffb262/_bXCJBiZ9h0H07R0-WXk4.mp4
+
+
+
           
     - 发言:
         谁: 小哈哥
@@ -185,31 +222,6 @@ $schema: Dialog
         标题: 如何筛选细分行业？
         描述: 3步了解行业信息
         禁用首次进入: true
-
-
-    - 图片:
-        地址: https://static.cleword.cn/uploads/89ffb262/5av-vsEJx46XqhlC-GiEE.JPG
-
-    - 发言:
-        谁: 小哈哥
-        说:
-        - 打开任意一个行业报告网站，你就可以找到非常多的行业信息。比如，我们先来浏览一下[艾瑞网，点击即可跳转](https://report.iresearch.cn/) 
-
-    - 发言:
-        谁: 小哈哥
-        说:
-        - 下面，我来具体介绍一下了解行业信息的步骤，教你如何从这些行业报告中，找到最有用的信息！
-        - 请你点击下方视频，观看具体讲解。
-
-    - 大纲:
-        标题: 3.2 如何了解行业信息
-        等级: 2
-
-
-    - 视频:
-        地址: https://static.cleword.cn/uploads/89ffb262/_bXCJBiZ9h0H07R0-WXk4.mp4
-
-
 
 
 
