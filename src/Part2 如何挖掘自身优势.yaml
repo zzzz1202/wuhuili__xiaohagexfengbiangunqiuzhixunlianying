@@ -274,21 +274,43 @@ $schema: Dialog
         谁: 小哈哥
         说:
         - 到这里，我们就学完了职业定位的第一个要素：自身。
-      - 撒花:       
+
+    - 撒花:
+
+    - 发言:
+        谁: 小哈哥
+        说:
+        - 我们来总结一下Part2的内容。
 
     - 大纲:
         标题: 总结
         等级: 1
 
+    - 图片:
+        地址: https://static.cleword.cn/uploads/89ffb262/2HgNWRcZC2dxXt5Dm_yIy.JPG
+
+    - 发言:
+        谁: 小哈哥
+        说:
+        - 帮助我们分析自身的冰山模型包括2个部分，分别是”冰山之上“的知识和技能，以及”冰山之下“的综合能力、性格/价值观和天赋。
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/89ffb262/KtRjgsOW1Jn69N8PuT4hJ.JPG
+
+    - 发言:
+        谁: 小哈哥
+        说:
+        - 首先，是冰山模型的最底层——性格特点/价值观/天赋：能指导你喜欢做什么，不喜欢做什么，擅长做什么。
 
 
+    - 图片:
+        地址: https://static.cleword.cn/uploads/89ffb262/GME-zpAFDK4o-QXjPuz9a.JPG
 
-
-
-
-
-
-
+    - 发言:
+        谁: 小哈哥
+        说:
+        - 其次，是中间层——综合能力：指导你如果要转行或换岗的话，可迁移的可能性是什么。
+以及冰山的最表层——知识和技能：指导你可以做什么。
 
     - 图片:
         地址: https://static.cleword.cn/uploads/89ffb262/t4RtUN9XQRhyr2eFVKBKq.JPG
