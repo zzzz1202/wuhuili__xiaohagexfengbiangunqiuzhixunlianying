@@ -94,8 +94,11 @@ $schema: Slideshow
             尺寸: 7
             字宽: 6
             对齐: 居中
+        - 文本:
+            内容: 冰山模型的最底层——性格特点/价值观/天赋：能指导你喜欢做什么，不喜欢做什么，擅长做什么。
+            对齐: 居左
         - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/q6SWB4AZD_2H3Th38uhyE.png
+            路径: https://static.cleword.cn/uploads/89ffb262/482j1Z0wINuika_11Gxfs.png
             尺寸: 7
             对齐: 居中
 
