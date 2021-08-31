@@ -38,12 +38,12 @@ $schema: Slideshow
             可视宽度: 大
         - 文本:
             内容: Part2 如何挖掘自身优势
-            尺寸: 7
+            尺寸: 6
             字宽: 6
             对齐: 居中
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/BuHNIc6BBikfXbhVYsOfN.png
-            尺寸: 7
+            尺寸: 6
             对齐: 居中
         - 文本:
             内容: 帮助我们分析自身的冰山模型包括2个部分，分别是”冰山之上“的知识和技能，以及”冰山之下“的综合能力、性格/价值观和天赋。
@@ -58,7 +58,7 @@ $schema: Slideshow
             可视宽度: 大
         - 文本:
             内容: 2.2 性格/价值观/天赋
-            尺寸: 7
+            尺寸: 6
             字宽: 6
             对齐: 居中
 
@@ -67,7 +67,7 @@ $schema: Slideshow
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/ty-8bC50et17CIofa5Yw2.JPG
-            尺寸: 7
+            尺寸: 6
             对齐: 居中
 
         - 文本:
@@ -75,23 +75,23 @@ $schema: Slideshow
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/6YTGvEU2bEAPWrD1Ui5xY.JPG
-            尺寸: 7
+            尺寸: 6
             对齐: 居中
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/OFDVgqw0Xnyf4k9_Idu2F.JPG
-            尺寸: 7
+            尺寸: 6
             对齐: 居中
         - 文本:
             内容: 3.如何分析自身优势？
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/5IxM0qlxb7dH80UgwdtrM.JPG
-            尺寸: 7
+            尺寸: 6
             对齐: 居中
 
         - 文本:
             内容: 总结
-            尺寸: 7
+            尺寸: 6
             字宽: 6
             对齐: 居中
         - 文本:
@@ -99,7 +99,7 @@ $schema: Slideshow
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/482j1Z0wINuika_11Gxfs.png
-            尺寸: 7
+            尺寸: 6
             对齐: 居中
 
     - 故事:
@@ -107,7 +107,7 @@ $schema: Slideshow
             可视宽度: 大
         - 文本:
             内容: 2.3 综合能力/知识技能
-            尺寸: 7
+            尺寸: 6
             字宽: 6
             对齐: 居中
 
@@ -116,7 +116,7 @@ $schema: Slideshow
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/51X95IOiiSZbuWiK9bqSW.JPG
-            尺寸: 7
+            尺寸: 6
             对齐: 居中
 
         - 文本:
@@ -124,11 +124,11 @@ $schema: Slideshow
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/rityusDOGcGE1W35Z_sTs.JPG
-            尺寸: 7
+            尺寸: 6
             对齐: 居中
         - 文本:
             内容: 总结
-            尺寸: 7
+            尺寸: 6
             字宽: 6
             对齐: 居中
         - 文本:
@@ -137,7 +137,7 @@ $schema: Slideshow
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/hTHoAxW7xBPKYVW2k1spg.JPG
-            尺寸: 7
+            尺寸: 6
             对齐: 居中
 
 
@@ -146,12 +146,12 @@ $schema: Slideshow
             可视宽度: 大
         - 文本:
             内容: Part3 如何筛选高薪行业
-            尺寸: 7
+            尺寸: 6
             字宽: 6
             对齐: 居中
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/Yf1tQVJvyvoRJZAoB6TlS.JPG
-            尺寸: 7
+            尺寸: 6
             对齐: 居中
         - 文本:
             内容: 3.1 6大行业判断标准
@@ -161,7 +161,7 @@ $schema: Slideshow
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/C22E23SZ2nh_pDVvAmHt3.JPG
-            尺寸: 7
+            尺寸: 6
             对齐: 居中
 
         - 文本:
@@ -172,7 +172,7 @@ $schema: Slideshow
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/X7gioCl_8nGfmD_9lwlBC.JPG
-            尺寸: 7
+            尺寸: 6
             对齐: 居中
 
         - 文本:
@@ -183,14 +183,14 @@ $schema: Slideshow
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/X7gioCl_8nGfmD_9lwlBC.JPG
-            尺寸: 7
+            尺寸: 6
             对齐: 居中
         - 文本:
             内容: 2. 了解行业信息的3个步骤
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/-o1pz9bgAkI-OnvWkG94Z.JPG
-            尺寸: 7
+            尺寸: 6
             对齐: 居中
 
     - 调用: 目录
