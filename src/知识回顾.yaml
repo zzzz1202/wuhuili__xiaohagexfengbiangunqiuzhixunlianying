@@ -63,7 +63,7 @@ $schema: Slideshow
             对齐: 居中
 
         - 文本:
-            内容: 1.如何分析性格特点？
+            内容: 1. 如何分析性格特点？
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/ty-8bC50et17CIofa5Yw2.JPG
@@ -71,7 +71,7 @@ $schema: Slideshow
             对齐: 居中
 
         - 文本:
-            内容: 2.如何分析价值观？
+            内容: 2. 如何分析价值观？
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/6YTGvEU2bEAPWrD1Ui5xY.JPG
@@ -82,7 +82,7 @@ $schema: Slideshow
             尺寸: 6
             对齐: 居中
         - 文本:
-            内容: 3.如何分析自身优势？
+            内容: 3. 如何分析自身优势？
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/5IxM0qlxb7dH80UgwdtrM.JPG
@@ -112,7 +112,7 @@ $schema: Slideshow
             对齐: 居中
 
         - 文本:
-            内容: 1.十二大职场综合能力
+            内容: 1. 十二大职场综合能力
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/51X95IOiiSZbuWiK9bqSW.JPG
@@ -120,7 +120,7 @@ $schema: Slideshow
             对齐: 居中
 
         - 文本:
-            内容: 2.如何提炼综合能力、知识/技能
+            内容: 2. 如何提炼综合能力、知识/技能？
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/rityusDOGcGE1W35Z_sTs.JPG
@@ -128,11 +128,11 @@ $schema: Slideshow
             对齐: 居中
         - 文本:
             内容: 总结
-            尺寸: 6
+            尺寸: 5
             字宽: 6
-            对齐: 居中
+            对齐: 居左
         - 文本:
-            内容: 冰山模型的中间层——综合能力：指导你如果要转行或换岗的话，可迁移的可能性是什么。
+            内容: 综合能力：指导你如果要转行或换岗的话，可迁移的可能性是什么。
                   冰山的最表层——知识和技能：指导你可以做什么。
             对齐: 居左
         - 图片:
