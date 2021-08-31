@@ -48,14 +48,15 @@ $schema: Slideshow
             字宽: 6
             对齐: 居中
         - 文本:
-            内容: 1）了解K12刚需教育行业里面的**前3-5名公司**（代替换图片）
+            内容: 1）了解K12刚需教育行业里面的**前3-5名公司**
+
 
 
 
                   了解到专注大众市场的老牌机构新东方（前3），中高端市场好未来（前3），和专注高端市场的精锐教育（黑马公司）。
 
         - 图片:
-            路径: https://res.pandateacher.com/cfxy-19-2019626204216.png
+            路径: https://static.cleword.cn/uploads/89ffb262/CM6AWPOeB8J2iOuamZcFz.png
             尺寸: 7
             对齐: 居中 
 
