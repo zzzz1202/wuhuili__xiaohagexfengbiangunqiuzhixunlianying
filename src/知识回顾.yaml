@@ -177,17 +177,17 @@ $schema: Slideshow
             对齐: 居中
 
         - 文本:
-            内容: 3.3 如何了解行业信息
+            内容: 3. 如何了解行业信息
             对齐: 居左 
         - 文本:
-            内容: 1. 16个常用的行业报告网站
+            内容: 1）16个常用的行业报告网站
             对齐: 居左
         - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/X7gioCl_8nGfmD_9lwlBC.JPG
+            路径: https://static.cleword.cn/uploads/89ffb262/qPYNRjdABKt1fHVQ_qdfj.jpg
             尺寸: 6
             对齐: 居中
         - 文本:
-            内容: 2. 了解行业信息的3个步骤
+            内容: 2）了解行业信息的3个步骤
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/-o1pz9bgAkI-OnvWkG94Z.JPG
