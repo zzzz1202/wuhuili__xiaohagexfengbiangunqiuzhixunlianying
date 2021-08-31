@@ -22,6 +22,7 @@ $schema: Slideshow
             对齐: 居中
         - 文本:
             内容: 首先通过行业报告网站，快速了解整个行业的情况。
+            尺寸: 4
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/f5aBLyfyDGCjNLOpjqIw4.jpg
