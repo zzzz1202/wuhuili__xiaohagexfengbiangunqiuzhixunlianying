@@ -185,9 +185,9 @@ $schema: Slideshow
         - 文本:
             内容: |
              ####3.如何了解行业信息
-             
-             1）16个常用的行业报告网站
 
+             1）16个常用的行业报告网站
+            对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/qPYNRjdABKt1fHVQ_qdfj.jpg
             尺寸: 6
