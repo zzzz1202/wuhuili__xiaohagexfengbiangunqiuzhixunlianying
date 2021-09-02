@@ -72,7 +72,8 @@ $schema: Slideshow
             对齐: 居中
 
         - 文本:
-            内容: 2.如何分析价值观？
+            内容: |
+             ####2.如何分析价值观？
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/6YTGvEU2bEAPWrD1Ui5xY.JPG
@@ -83,7 +84,8 @@ $schema: Slideshow
             尺寸: 6
             对齐: 居中
         - 文本:
-            内容: 3.如何分析自身优势？
+            内容: |
+             ####3.如何分析自身优势？
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/5IxM0qlxb7dH80UgwdtrM.JPG
@@ -92,7 +94,7 @@ $schema: Slideshow
 
         - 文本:
             内容: |
-              ####总结
+              ###总结
 
 
               性格特点/价值观/天赋，能指导你喜欢做什么，不喜欢做什么，擅长做什么，**从而排除不适合自己的工作**。
