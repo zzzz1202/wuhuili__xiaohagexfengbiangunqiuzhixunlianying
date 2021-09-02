@@ -60,10 +60,9 @@ $schema: Slideshow
             可视宽度: 大
         - 文本:
             内容: |
-             2.2 性格/价值观/天赋
-
+             ###性格/价值观/天赋
             对齐: 居中
-
+        - 换行:
         - 文本:
             内容: |
              ####1.如何分析性格特点？
@@ -72,11 +71,12 @@ $schema: Slideshow
             路径: https://static.cleword.cn/uploads/89ffb262/ty-8bC50et17CIofa5Yw2.JPG
             尺寸: 6
             对齐: 居中
-
+        - 换行:
         - 文本:
             内容: |
              ####2.如何分析价值观？
             对齐: 居左
+        - 换行:
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/6YTGvEU2bEAPWrD1Ui5xY.JPG
             尺寸: 6
@@ -85,22 +85,25 @@ $schema: Slideshow
             路径: https://static.cleword.cn/uploads/89ffb262/scGsvNeSUXJuyNGdv5y72.jpg
             尺寸: 6
             对齐: 居中
+        - 换行:
         - 文本:
             内容: |
              ####3.如何分析自身优势？
             对齐: 居左
+        - 换行:
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/5IxM0qlxb7dH80UgwdtrM.JPG
             尺寸: 6
             对齐: 居中
-
+        - 换行:
         - 文本:
             内容: |
-              ###总结
-
-
+              ####总结
+        - 换行:
+        - 文本:
+            内容: |
               性格特点/价值观/天赋，能指导你喜欢做什么，不喜欢做什么，擅长做什么，**从而排除不适合自己的工作**。
-
+        - 换行:
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/482j1Z0wINuika_11Gxfs.png
             尺寸: 6
@@ -110,36 +113,40 @@ $schema: Slideshow
         - 布局:
             可视宽度: 大
         - 文本:
-            内容: 2.3 综合能力/知识技能
-            尺寸: 6
-            字宽: 6
+            内容: |
+              ###综合能力/知识技能
             对齐: 居中
+        - 换行:
 
         - 文本:
             内容: |
              ####1.十二大职场综合能力
             对齐: 居左
+        - 换行:
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/51X95IOiiSZbuWiK9bqSW.JPG
             尺寸: 6
             对齐: 居中
-
+        - 换行:
         - 文本:
             内容: |
              ####2.如何提炼综合能力、知识/技能？
             对齐: 居左
+        - 换行:
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/rityusDOGcGE1W35Z_sTs.JPG
             尺寸: 6
             对齐: 居中
+        - 换行:
         - 文本:
             内容: |
-              ###总结
-              
-
-              
+              ####总结
+        - 换行:              
+        - 文本:
+            内容: |
               综合能力、知识和技能：指导你如果转行或转岗，有哪些**可迁移的可能性**。
             对齐: 居左
+        - 换行:
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/hTHoAxW7xBPKYVW2k1spg.JPG
             尺寸: 6
@@ -150,14 +157,15 @@ $schema: Slideshow
         - 布局:
             可视宽度: 大
         - 文本:
-            内容: Part3 如何筛选高薪行业
-            尺寸: 6
-            字宽: 6
+            内容: |
+             ###Part3 如何筛选高薪行业
             对齐: 居中
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/Yf1tQVJvyvoRJZAoB6TlS.JPG
             尺寸: 6
             对齐: 居中
+        - 换行:
+          
         - 文本:
             内容: |
              ####1.6大行业判断标准
