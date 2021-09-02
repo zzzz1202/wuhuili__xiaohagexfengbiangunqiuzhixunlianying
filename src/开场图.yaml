@@ -2,8 +2,11 @@ $schema: Slideshow
 
 幻灯片:
   标题: L1《职业定位（上）》
-
+  
   内容:
-
+    - 文本: |
+        ## L1《职业定位（上）》
+        
+        
     - 图片:
-        https://static.cleword.cn/uploads/89ffb262/XNBOLOVHQN9dqifLxYkHQ.JPG
+        https://static.cleword.cn/uploads/89ffb262/ZOKwis718OuLUFsweh12B.JPG
