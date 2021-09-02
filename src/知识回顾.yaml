@@ -38,7 +38,8 @@ $schema: Slideshow
         - 布局:
             可视宽度: 大
         - 文本:
-            内容: Part2 如何挖掘自身优势
+            内容: |
+              ###Part2 如何挖掘自身优势
             对齐: 居中
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/BuHNIc6BBikfXbhVYsOfN.png
@@ -58,9 +59,9 @@ $schema: Slideshow
         - 布局:
             可视宽度: 大
         - 文本:
-            内容: 2.2 性格/价值观/天赋
-            尺寸: 6
-            字宽: 6
+            内容: |
+             2.2 性格/价值观/天赋
+
             对齐: 居中
 
         - 文本:
