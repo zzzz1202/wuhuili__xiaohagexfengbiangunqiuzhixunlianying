@@ -1,6 +1,10 @@
 {
-  "input": "src",
+  "name": "小哈哥x风变丨求职训练营",
+  "description": "500强职业经理人，助你斩获高薪offer",
+  "version": "0.0.1",
   "main": "main",
+  "input": "src",
+  "output": "out",
   "schema": {
     "url": "https://surfer-modelling.cleword.cn/schema"
   },
@@ -8,8 +12,5 @@
     "name": "Surfer",
     "url": "https://surfer.cleword.cn/#/system"
   },
-  "version": "0.0.1",
-  "output": "out",
-  "name": "小哈哥x风变丨求职训练营",
-  "description": "500强职业经理人，助你斩获高薪offer"
+  "cover": "https://static.cleword.cn/uploads/89ffb262/seriTm5dKUHD7pC0trdMr.jpg"
 }
