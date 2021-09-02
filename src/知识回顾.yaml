@@ -45,6 +45,7 @@ $schema: Slideshow
             路径: https://static.cleword.cn/uploads/89ffb262/BuHNIc6BBikfXbhVYsOfN.png
             尺寸: 6
             对齐: 居中
+        - 换行:
         - 文本:
             内容: 帮助我们分析自身的**冰山模型**包括2个部分，分别是”冰山之上“的**知识和技能**，以及”冰山之下“的**综合能力、性格/价值观和天赋**。
             对齐: 居左
