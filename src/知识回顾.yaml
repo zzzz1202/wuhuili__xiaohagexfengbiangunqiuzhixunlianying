@@ -12,9 +12,8 @@ $schema: Slideshow
         - 布局:
             可视宽度: 大
         - 文本:
-            内容: Part1 职业定位3大要素
-            尺寸: 6
-            字宽: 6
+            内容: |
+             ###Part1 职业定位3大要素
             对齐: 居中
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/wSqe0WShk2eY37FegscGa.JPG
