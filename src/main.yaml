@@ -81,5 +81,10 @@ $schema: Dialog
         - 下面，我们先来学习Part1的内容：**职业定位3大要素**。
     - 图片:
         地址: https://static.cleword.cn/uploads/89ffb262/HB-2il2JBTVsUFRbTfukE.JPG
+
+    - 发言:
+        谁: 小哈哥
+        说:
+        - 请点击目录中的Part1，进入课程的学习。
         
     - 调用: 目录
